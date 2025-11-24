@@ -136,6 +136,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Nuxt.js team
 - Supabase team
 - All contributors
-
----
-Made with ❤️ by Phan Hai
